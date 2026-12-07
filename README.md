@@ -1,7 +1,7 @@
 <h1 align="center">Merhaba, ben Armin 👋</h1>
 
 <p align="center">
-  <b>Yapay zekâ ve veri odaklı yazılım geliştirici</b> · İstanbul Teknik Üniversitesi<br/>
+  <b>İstanbul Teknik Üniversitesi · Yapay Zekâ ve Veri Mühendisliği 3. sınıf öğrencisi</b><br/>
   Bilgisayarlı görü, LLM tabanlı ürünler ve gerçek bir sorunu çözen web platformları üzerinde çalışıyorum.
 </p>
 
